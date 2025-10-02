@@ -1,45 +1,54 @@
 body {
-    margin: 0;
-    font-family: Arial, sans-serif;
+    font-family: Arial;
     background-color: #d9d9d9;
-   
-}
-
-.container {
-    text-align: center;
-    margin-top: 0px;
-}
-
-h2 {
-    background-color: #111;
-    color: #fff;
-    padding: 0px;
-    text-align: center;
     width: 100%;
-    margin: 0%;
-    height: 200px;
-    box-sizing: border-box;
-}
-
-.subtexto {
-    padding: 10px;
-    color: #42D3FF;
-    font-size: 16px;
-    margin-top: 5px;
+    margin: 0px;
 }
 
 .cabecalho {
-    background-color: #111;
-    padding: 20px;
+    background: #111;
+    color: white;
+    text-align: left;
+    padding: 40px 20px;
+    width: 100%;
+    height: 250px;
 }
 
+.cabecalho h1{
+    font-size: 36px;
+    text-align: left;
+    margin: 0 auto;
+    margin-left: 380px;
+    width: 30%;
+}
 
-.cadastro-box {
-    background: #f9f9f9;
-    width: 360px;
+.cabecalho p{
+    color: #42D3FF;
+    font-size: 18px;
+    margin-top: 25px;
+    text-align: left;
+    margin-left: 380px;
+    width: 25%
+    
+}
+
+.formulario-box{
+    background: white;
+    width:670px;
     margin: 30px auto;
+    margin-left: 380px;
+    margin-top: 40px;
     padding: 22px;
     border-radius: 8px;
     box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+
+}
+.formulario-box h2{
+    color: black;
+    text-align: left;
+    margin: 0 auto;
+    margin-left: 20px;
+    margin-top: 40px;
+    ;
 }
 
